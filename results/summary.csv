@@ -1,0 +1,7 @@
+state,cells,share_from_top_donor,held_out_donor_recall,cell_level_top20_true_markers,pseudobulk_top20_true_markers,cell_level_top20_donor_genes,pseudobulk_top20_donor_genes,donors_with_10plus_cells
+classical,1965,0.27,0.882,15,15,1,1,4
+atypical,926,0.26,0.546,15,15,1,3,4
+activated,936,0.27,0.564,15,15,1,2,4
+class-switched,1164,0.29,0.647,15,15,2,2,4
+IgM-memory,807,0.27,0.478,15,15,0,1,4
+IFN-high,202,0.73,0.005,12,12,8,3,4
