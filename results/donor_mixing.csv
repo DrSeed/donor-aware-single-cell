@@ -1,0 +1,3 @@
+metric,value
+"mean local donor entropy, uncorrected",0.373
+"mean local donor entropy, donor-centred",0.964
